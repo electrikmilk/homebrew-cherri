@@ -6,26 +6,26 @@ class Cherri < Formula
   # macOS binaries
   on_macos do
     on_arm do
-      url "https://github.com/electrikmilk/cherri/releases/download/v2.4.0/cherri_darwin-arm64.zip"
-      sha256 "745f96c60d09406725ad5ef846307fddd3a965c3dcf52b70b552895509a340ec"
+      url "https://github.com/electrikmilk/cherri/releases/download/v3.0.0/cherri_darwin-arm64.zip"
+      sha256 "43b92d11604a4f789435cbf699b773a219a9da651d868cd726a5989e3dd7d90f"
     end
 
     on_intel do
-      url "https://github.com/electrikmilk/cherri/releases/download/v2.4.0/cherri_darwin-x86_64.zip"
-      sha256 "637bf9ef7e9ad6abc66bc15dd20d4f671db428bddbd8f8fb7e42baa16ebe0873"
+      url "https://github.com/electrikmilk/cherri/releases/download/v3.0.0/cherri_darwin-x86_64.zip"
+      sha256 "5eef6a4601d569aeae29310796b6c9924130a161f6bda35eb9e657cdbc9ed603"
     end
   end
 
   # Linux binaries
   on_linux do
     on_arm do
-      url "https://github.com/electrikmilk/cherri/releases/download/v2.4.0/cherri_linux-arm64.zip"
-      sha256 "b39f1c1adc38d584be7bf549ede383f899a982b59e5cdd799d50a42067e914ce"
+      url "https://github.com/electrikmilk/cherri/releases/download/v3.0.0/cherri_linux-arm64.zip"
+      sha256 "caef2c238400521fceefd9181d4a68be82afcd24316ff49d5bcaa3e4719e3f63"
     end
 
     on_intel do
-      url "https://github.com/electrikmilk/cherri/releases/download/v2.4.0/cherri_linux-x86_64.zip"
-      sha256 "160c2d71c2a3653a20f0b80a1e7505ee846137ef17e209f511c873e4471b8e44"
+      url "https://github.com/electrikmilk/cherri/releases/download/v3.0.0/cherri_linux-x86_64.zip"
+      sha256 "579af146b249740217b82dfcb27f6ed0248ec5ac768f123b922dca01e7cf665e"
     end
   end
 
